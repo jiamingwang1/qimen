@@ -1,0 +1,26 @@
+[
+  {
+    "id": "feedback_1768173057874_1nir9ykpi",
+    "userId": "user_1768172983972_yo9yuzrw3",
+    "username": "aaa",
+    "type": "bug",
+    "title": "1",
+    "content": "1",
+    "contact": "",
+    "status": "pending",
+    "createdAt": "2026-01-11T23:10:57.874Z",
+    "updatedAt": "2026-01-11T23:10:57.874Z"
+  },
+  {
+    "id": "feedback_1768176306419_gkq118j3t",
+    "userId": "user_1768176207804_0iyvsr860",
+    "username": "aaaa",
+    "type": "suggestion",
+    "title": "1",
+    "content": "1",
+    "contact": "",
+    "status": "pending",
+    "createdAt": "2026-01-12T00:05:06.419Z",
+    "updatedAt": "2026-01-12T00:05:06.419Z"
+  }
+]

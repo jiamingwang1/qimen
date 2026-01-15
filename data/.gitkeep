@@ -1,0 +1,2 @@
+# This file ensures the data directory is included in git
+# Data files will be stored here on the server

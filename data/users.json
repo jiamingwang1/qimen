@@ -1,0 +1,30 @@
+[
+  {
+    "id": "user_1768172983972_yo9yuzrw3",
+    "username": "aaa",
+    "email": "chc2662@163.com",
+    "password": "111111",
+    "createdAt": "2026-01-11T23:09:43.972Z"
+  },
+  {
+    "id": "user_1768176207804_0iyvsr860",
+    "username": "aaaa",
+    "email": "aa@163.com",
+    "password": "aaaaaa",
+    "createdAt": "2026-01-12T00:03:27.804Z"
+  },
+  {
+    "id": "user_1768182967812_lkhv807jm",
+    "username": "jjl",
+    "email": "aa@mm.com",
+    "password": "aaaaaaa",
+    "createdAt": "2026-01-12T01:56:07.812Z"
+  },
+  {
+    "id": "user_1768282972273_vz3wv7q7k",
+    "username": "abc",
+    "email": "cbc@qq.com",
+    "password": "111111",
+    "createdAt": "2026-01-13T05:42:52.273Z"
+  }
+]

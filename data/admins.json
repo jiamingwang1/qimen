@@ -1,0 +1,9 @@
+[
+  {
+    "id": "admin_default",
+    "username": "admin",
+    "password": "admin123",
+    "role": "super_admin",
+    "createdAt": "2026-01-11T23:11:31.628Z"
+  }
+]
